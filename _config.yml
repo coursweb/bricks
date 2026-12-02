@@ -2,6 +2,7 @@ remote_theme: coursweb/jk-theme
 title: Cours Bricks
 description: Module de cours sur Bricks et WordPress.
 lang: fr-FR
+version: 1.1
 chapters:
  - title: Cours-web
    url: https://cours-web.ch/
